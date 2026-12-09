@@ -151,7 +151,7 @@ class DataStream:
         for processor in self.processors:
             if type(processor) is processor_type:
                 return processor
-        raise ValueError(f"No {processor_type.__name__} processor registed")
+        raise ValueError(f"No {processor_type.__name__} processor registered")
 
     def process_stream(self, stream: list[Any]) -> None:
         def error_msg(data: Any) -> None:
